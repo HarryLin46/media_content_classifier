@@ -1,0 +1,9 @@
+/.vscode
+/artifacts
+/cache
+/data
+/predictions.csv
+/test_data
+/test_data_raw
+/train_data
+/__pycache__

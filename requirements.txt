@@ -1,0 +1,11 @@
+# Core numerical & vision
+numpy>=1.24.0
+pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Machine learning
+scikit-learn>=1.3.0
+torch>=2.0.0
+
+# OpenCLIP (import 名稱是 open_clip；套件名為 open-clip-torch)
+open-clip-torch>=2.20.0
